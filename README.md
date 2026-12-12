@@ -1,8 +1,6 @@
-# dragons-crown-pro-nx2
-Dragon's Crown Pro for Nintendo Switch 2 (KaiHEN) — build guide, setup, and recommended nx.ini config
 # Dragon's Crown Pro — Nintendo Switch 2 (KaiHEN)
 
-A Nintendo Switch 2 port/build configuration of **Dragon's Crown Pro** running via **KaiHEN** (`hbmenu` / Title Takeover).
+A Nintendo Switch 2 setup and configuration guide for **Dragon's Crown Pro** running via **KaiHEN** (`hbmenu` / Title Takeover).
 
 ---
 
@@ -50,7 +48,7 @@ sdmc:/
 
 ## ⚙️ Step 3: Recommended `nx.ini` Configuration
 
-Create or replace `sdmc:/switch/dragons_crown_pro/nx.ini` with the following settings for stable 60 FPS frame pacing and crash-free booting on KaiHEN:
+Download `nx.ini` from this repository (or create `sdmc:/switch/dragons_crown_pro/nx.ini`) with the following settings for stable 60 FPS frame pacing and crash-free booting on KaiHEN:
 
 ```ini
 NX_SAFE=0
@@ -69,15 +67,15 @@ FRAME_DUMP=0
 
 ---
 
-## 🛠️ Building from Source
+## 🛠️ Building `dragons_crown_pro.nro` from Source
 
 1. **Install Prerequisites:**
    * Install **devkitPro** (`devkitA64`, `libnx`, and Switch portlibs) along with **CMake**, **Ninja**, and **Python 3**.
    * Ensure your Switch 2 (`libounce`) toolchain environment variables (`DEVKITPRO`, `DEVKITA64`) are configured.
-2. **Clone the Repository:**
+2. **Clone the Upstream Source Repository (`DevCrashDay/dragons-crown-pro-nx` on GitHub):**
    ```bash
-   git clone --recursive <your-repo-url>
-   cd <your-repo-folder>
+   gh repo clone DevCrashDay/dragons-crown-pro-nx
+   cd dragons-crown-pro-nx
    ```
 3. **Compile the `.nro` (Release / RelWithDebInfo):**
    * Run the Switch build script (do **not** use `-StockMesa` or a `Debug` CMake preset, as unoptimized builds will run in slow motion):
@@ -115,3 +113,9 @@ FRAME_DUMP=0
 * **Where to find logs:**
   * Game runtime logs: `sdmc:/switch/dragons_crown_pro/logs/`
   * KaiHEN system/trace logs: `sdmc:/nx2/` or `sdmc:/ns2-trace.log`
+
+---
+
+## 🙏 Credits
+
+* Upstream port by **`DevCrashDay/dragons-crown-pro-nx`** on GitHub
