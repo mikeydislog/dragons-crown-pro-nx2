@@ -23,8 +23,9 @@ A Nintendo Switch 2 setup and configuration guide for Dragon's Crown Pro running
 
 ⚙️ Step 2: Recommended nx.ini Settings
 
-Download 'nx.ini' from this repo or save these core settings in 'sdmc:/switch/dragons_crown_pro/nx.ini':
-'''ini
+Download `nx.ini` from this repo or save these core settings in `sdmc:/switch/dragons_crown_pro/nx.ini`:
+
+```ini
 NX_SAFE=0
 NX_BOOST=1
 NX_PERSISTENT_RING=1
@@ -37,7 +38,8 @@ VSYNC=1
 STALL_DUMP=0
 GL_DEBUG=0
 FRAME_DUMP=0
-'''
+```
+
 Use code with caution.
 (Also keep NX_BOOST=1, NX_DMEM_MB=2560, NX_JIT_MB=32, and all debug/dump flags set to 0, matching the nx.ini file in this repository.)
 
