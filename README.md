@@ -6,7 +6,7 @@ A Nintendo Switch 2 setup and configuration guide for **Dragon's Crown Pro** run
 
 ## ⚠️ Important Performance & Boot Notes
 
-* **Initial Boot Time (~1 Minute):** Please be patient on launch—it takes **approximately 1 minute** to load past the initial black/loading screens and reach the title screen. Do not close the app while it initializes.
+* **Boot Time (~1 Minute):** Please be patient on launch—it takes **approximately 1 minute** to load past the initial black/loading screens and reach the title screen. Do not close the app while it initializes.
 * **Shader & JIT Compilation Stutter:** You will experience brief stutters the first time new animations, spell effects, or particles appear on screen. This is caused by on-the-fly **Mesa shader compilation** and **Box64 JIT translation**. Once cached, repeat animations will run smoothly at 60 FPS—do not delete your `cache/` folder once built.
 
 ---
